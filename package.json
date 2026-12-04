@@ -84,10 +84,10 @@
     "marked": "^4.0.16",
     "mjml": "^4.15.3",
     "mjml-browser": "^4.18.0",
-    "mongoose": "^8.6.0",
+    "mongoose": "^8.24.10",
     "mui-tel-input": "^9.0.1",
     "negotiator": "^0.6.2",
-    "next": "14.2.35",
+    "next": "16.5.0",
     "node-xlsx": "^0.21.0",
     "nprogress": "^0.2.0",
     "papaparse": "^5.4.1",
@@ -124,7 +124,7 @@
     "zod": "^3.23.8"
   },
   "devDependencies": {
-    "@babel/core": "^7.17.9",
+    "@babel/core": "^7.29.17",
     "@jest/globals": "^29.0.0",
     "@playwright/test": "^1.61.0",
     "@storybook/addon-docs": "9.1.19",
